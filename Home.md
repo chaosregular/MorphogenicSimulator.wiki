@@ -23,9 +23,10 @@ Because reality is layered, compressible, and participatory. We build to underst
 - [[Chaos_Bombs]]: Half-formed ideas waiting to explode into clarity.  
 - [[DEVLOG]]: Living log of progress and insight.  
 - [[Media]]: Some related results / visualizations.
+
 ## Get Involved
 We welcome thinkers, coders, poets, and rebels. Read, experiment, document, discuss. Let’s grow this reality together.
-
+[[DEVLOG]] and [[Media]] may be good starting point.
 
 ## License
 GPLv3 — because freedom is a fractal.
