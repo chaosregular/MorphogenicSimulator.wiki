@@ -15,7 +15,7 @@ If there are some POI in attached file feel free ask, I will provide more detail
 
 I'm considering next moves, probably for simulation part it would be more advanced template of universal 'chaos coupler;, but it requires more discussion - please stop your self from coding for now.
 
-We discussed reality as highly interconnected complex system, from quantum fluctuation level to interference of ideas - and my guess is, we should more go into flexibility of simulator than into practical applications. Ideally it would be salable in whole range of reality's layers - both physical and abstract - although it seems there is no sharp border between - maybe they are even inherently different sides of same coin.
+We discussed reality as highly interconnected complex system, from quantum fluctuation level to interference of ideas - and my guess is, we should more go into flexibility of simulator than into practical applications. Ideally it would be scalable in whole range of reality's layers - both physical and abstract - although it seems there is no sharp border between - maybe they are even inherently different sides of same coin.
 
 Please treat this as seed of this chat - and as we are talking about reality as a whole - there is no particular direction we must go - but maybe you can some most pressing issues we should address?
 
