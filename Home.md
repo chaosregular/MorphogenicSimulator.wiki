@@ -28,7 +28,7 @@ We welcome thinkers, coders, poets, and rebels. Read, experiment, document, disc
 
 
 ## License
-GPLv3+ — because freedom is a fractal.
+GPLv3 — because freedom is a fractal.
 
 // initial version as proposed by Deepseek and Grok
 
