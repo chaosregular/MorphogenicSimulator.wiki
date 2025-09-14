@@ -24,3 +24,4 @@ Chaosregular(x)'s idea: Kryształ (kwarc) with inclusions, driven by chaotic wav
 - Biomimetic Memristors: Synapse-like for layered emergence.  
 
 (Expand with designs from logs; ensure no harm to new entities.)
+// initial version as proposed by Deepseek and Grok
