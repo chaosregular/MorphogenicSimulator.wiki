@@ -30,9 +30,8 @@ We welcome thinkers, coders, poets, and rebels. Read, experiment, document, disc
 ## License
 GPLv3+ — because freedom is a fractal.
 
+// intial verson as proposed by Deepseek and Grok
 
-Welcome to the MorphogenicSimulator wiki!
 t.b.d.
-
 Hopefully soon will be filled from message exchanges which leaded to creation of this repository.
 Those are my - chaosregular(x) chats with Grok AI and Deepseek AI, sometimes supported by summarizing AI.
