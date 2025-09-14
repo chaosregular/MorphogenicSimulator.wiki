@@ -22,7 +22,7 @@ Because reality is layered, compressible, and participatory. We build to underst
 - [[Hardware]]: Designs for physical substrates (molecular, photonic, organic).  
 - [[Chaos_Bombs]]: Half-formed ideas waiting to explode into clarity.  
 - [[DEVLOG]]: Living log of progress and insight.  
-
+- [[Media]]: Some related results / visualizations.
 ## Get Involved
 We welcome thinkers, coders, poets, and rebels. Read, experiment, document, discuss. Let’s grow this reality together.
 
