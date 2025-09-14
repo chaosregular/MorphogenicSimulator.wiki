@@ -30,7 +30,7 @@ We welcome thinkers, coders, poets, and rebels. Read, experiment, document, disc
 ## License
 GPLv3+ — because freedom is a fractal.
 
-// intial verson as proposed by Deepseek and Grok
+// initial version as proposed by Deepseek and Grok
 
 t.b.d.
 Hopefully soon will be filled from message exchanges which leaded to creation of this repository.
