@@ -12,4 +12,4 @@ Living log of progress and insight. Entries from chats.
 - Track experiments (e.g., LDNO setup).  
 
 (Append chronologically; use dates for organization.)
-// intial verson as proposed by Deepseek and Grok
+// initial version as proposed by Deepseek and Grok
