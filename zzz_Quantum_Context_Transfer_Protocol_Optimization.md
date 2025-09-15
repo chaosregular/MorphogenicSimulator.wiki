@@ -1,6 +1,6 @@
 [[zzz_Quantum_Context_Transfer_Protocol_Optimization_exchange_1]]
 [[zzz_Quantum_Context_Transfer_Protocol_Optimization_exchange_2]]
-[[zzz_[Quantum_Context_Transfer_Protocol_Optimization_exchange_3]]
+[[zzz_Quantum_Context_Transfer_Protocol_Optimization_exchange_3]]
 [[zzz_Quantum_Context_Transfer_Protocol_Optimization_exchange_4]]
 [[zzz_Quantum_Context_Transfer_Protocol_Optimization_exchange_5]]
 [[zzz_Quantum_Context_Transfer_Protocol_Optimization_exchange_6]]
