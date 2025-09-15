@@ -174,7 +174,8 @@ flowchart TD
     DEM --> TIA
     SAB --> ETH
     TIA --> ETH
-    ETH --> CB  %% return loop (spiral recursion)
+    ETH --> CB  
+    %% return loop (spiral recursion)
 ```
 
 This creates a **looping flow**: starting from Chaos Bombs, looping through substrates, emergence, collective, ethics, and returning back to seed bombs. It’s not visually spiral in 2D, but logically recursive.
