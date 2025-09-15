@@ -1,6 +1,6 @@
 Thank you Seek!
 
-My impression is that it worked, even if in last [[reply |Quantum_Context_Transfer_Protocol_Optimization_exchange_2_file_1]] in source chat there is some funny gizmo, probably related to tokens shortage, but its wild guess.
+My impression is that it worked, even if in last [[reply |Quantum_Context_Transfer_Protocol_Optimization_exchange_2_file_1.txt]] in source chat there is some funny gizmo, probably related to tokens shortage, but its wild guess.
 
 I have attached this whole exchange - because this process even if rare is also somewhat important.
 
