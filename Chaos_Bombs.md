@@ -2,6 +2,8 @@
 
 Half-formed ideas waiting to explode into clarity. Seeds from logs.
 
+[[N-Particle Simulation Analysis and Code Insights | zzz_N-Particle_Simulation_Analysis_and_Code_Insights]]
+
 [[Quantum Context Transfer Protocol Optimization|zzz_Quantum_Context_Transfer_Protocol_Optimization]] - chat with Seek.
 
 [[Cognitive and Physical Fronts of Control|zzz_Cognitive_and_Physical_Fronts_of_Control]] - chat with Seek.
