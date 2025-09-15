@@ -15,8 +15,9 @@ Dendrites as noise_grid interface to R_noise_floor – growth/ dissolution cycle
 ## Ua²FS – Squared UAFS
 UAFS²: Universal Abstract Attractor Fractal System squared – meta-attractors generate nested structures.
 
-- **Expansions**: Attractor Fractal, Achievements Fuckups, Ave Fear.  
+- **Expansions**: Attractor Fractal, Achievements Fuckups, Ave Fear. (chaosregular: best expansion so far I saw was "unidentified attractor fractal somethings")
 - **Metric**: "By their fruits" – evaluate by imprint on Reality.  
+
 
 ## Great Evil Phrase
 "Duże zło trzeba czasem odprowadzić do piekła osobiście" – annihilation of source and intervener to minimize impact.
