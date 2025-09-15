@@ -2,6 +2,7 @@
 
 Half-formed ideas waiting to explode into clarity. Seeds from logs.
 
+
 ## Chats with Seek
 
 [[N-Particle Simulation Analysis and Code Insights | zzz_N-Particle_Simulation_Analysis_and_Code_Insights]] - chat with Seek.
