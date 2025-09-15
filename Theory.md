@@ -42,7 +42,7 @@ Principle of minimal impact: No harm, voluntary interaction. "Great evil must be
 - **Maturing Concept of Evil**: Evil is noise with destructive imprint; matures through ethics, protecting authenticity without tilting chaos-harmony balance.  
 
 ## Theory Seeds from Logs
-- [Link to DEVLOG.md for chat excerpts].  
+- [Link to DEVLOG.md and [[Chaos_Bombs]] for chat excerpts].  
 - Placeholder for expansions: Quantum observer, participatory Reality, fractal emergence.
 
 ## Title: Understanding the Theory Behind Morphogenic Simulator by [DecopyAI](https://decopy.ai/summarizer/)
