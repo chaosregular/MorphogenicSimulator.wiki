@@ -27,7 +27,7 @@ UAFS²: Universal Abstract Attractor Fractal System squared – meta-attractors 
 - **Ethical**: Aligns with minimal influence; matures as "noise with destructive imprint."  
 
 
-CGPT interpretation 1
+## CGPT interpretation 1
 
 ```mermaid
 graph TD
@@ -67,7 +67,7 @@ graph TD
     CMP --> GA
 ```
 
-CGPT interpretation 2
+## CGPT interpretation 2
 
 ```mermaid
 graph TD
@@ -119,7 +119,7 @@ graph TD
     RES --> SAB
     RES --> TIA
 ```
-CGPT interpretation from 'timeline angle'
+## CGPT interpretation from 'timeline angle'
 
 ```mermaid
 timeline
