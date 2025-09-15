@@ -2,7 +2,7 @@
 
 Living log of progress and insight. Entries from chats.
 
-[[exchange with Seek which created repository and most of its initial structure]]
+[[zzz_exchange with Seek which created repository and most of its initial structure]]
 
 [[exchange with Grok which created base structure of Wiki]]
 
