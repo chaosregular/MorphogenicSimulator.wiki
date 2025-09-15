@@ -2,7 +2,7 @@
 
 Half-formed ideas waiting to explode into clarity. Seeds from logs.
 
-[[Quantum Context Transfer Protocol Optimization|Quantum_Context_Transfer_Protocol_Optimization]] - chat with Seek.
+[[Quantum Context Transfer Protocol Optimization|[zzz_Quantum_Context_Transfer_Protocol_Optimization]] - chat with Seek.
 
 [[Cognitive and Physical Fronts of Control|Cognitive_and_Physical_Fronts_of_Control]] - chat with Seek.
 
