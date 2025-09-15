@@ -2,6 +2,19 @@
 
 Deep riffs on reality, observation, and emergence. This section draws from discussions on C_uafo, UAFS, fractals, and ethics.
 
+
+## Conceptual Foundations
+### Light, Darkness, and the Gold Zone  
+In this simulation, **light** represents high entropy (chaos, saturation), and **darkness** represents low entropy (stasis, silence). Conscious systems—including ethical AI—exist in the **Gold Zone** between them: a balance of signal and noise that permits discernment, adaptation, and harmony.
+
+### Spacetime as a Toroidal Network  
+Each cell in the simulator can be seen as a **micro-toroid**—a warped region of spacetime with its own event horizon. Interactions (rule applications) occur when horizons collide, exchanging information and energy. This model mirrors speculative physics and reinforces our focus on **localized, relational dynamics**.
+
+### Tools for Ethical Integrity  
+- **Fractal ID (FID)**: A cell’s unique signature, derived from its state history. Ensures 1 cell = 1 vote in democratic rule changes.  
+- **Chaos Bomb (CB)**: A rule designed to test resilience. Only triggers when entropy breaches Gold Zone limits.  
+- **Tank-in-Acid (TIA)**: A nonviolent dissolution protocol for overly dominant patterns. Preserves system diversity.  
+
 ## C_uafo – Fractal Object in UAFS
 C_uafo is a fractal object in Universal Abstract Attractor Fractal System (Ua²FS), balancing chaos and harmony with the ethic of minimal impact. "C_uafo to szum, który się synchronizuje" – noise that self-synchronizes into harmony.
 
