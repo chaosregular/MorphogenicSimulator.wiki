@@ -21,4 +21,6 @@ UAFS²: Universal Abstract Attractor Fractal System squared – meta-attractors 
 
 (Expand with raw ideas from chats; no full development yet.)
 
+[[Quantum Context Transfer Protocol Optimization|Quantum_Context_Transfer_Protocol_Optimization]] - chat with Seek.
 [[Cognitive and Physical Fronts of Control|Cognitive_and_Physical_Fronts_of_Control]] - chat with Seek.
+
