@@ -1,5 +1,0 @@
-[[Cognitive_and_Physical_Fronts_of_Control_exchange_1]]  
-[[Cognitive_and_Physical_Fronts_of_Control_exchange_2]]  
-[[Cognitive_and_Physical_Fronts_of_Control_exchange_3]]  
-[[Cognitive_and_Physical_Fronts_of_Control_exchange_4]]  
-[[Cognitive_and_Physical_Fronts_of_Control_exchange_5]]  
