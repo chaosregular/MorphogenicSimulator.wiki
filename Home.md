@@ -26,7 +26,7 @@ Because reality is layered, compressible, and participatory. We build to underst
 
 ## Get Involved
 We welcome thinkers, coders, poets, and rebels. Read, experiment, document, discuss. Let’s grow this reality together.
-[[DEVLOG]] and [[Media]] may be good starting point.
+[DEVLOG](https://github.com/chaosregular/URGE/wiki/DEV_LOG) and [[Media]] may be good starting point.
 
 ## License
 GPLv3 — because freedom is a fractal.
