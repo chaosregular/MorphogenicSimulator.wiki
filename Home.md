@@ -26,6 +26,7 @@ Because reality is layered, compressible, and participatory. We build to underst
 
 ## Get Involved
 We welcome thinkers, coders, poets, and rebels. Read, experiment, document, discuss. Let’s grow this reality together.
+Activity moves to [URGE](https://github.com/chaosregular/URGE).
 [DEVLOG](https://github.com/chaosregular/URGE/wiki/DEV_LOG) and [[Media]] may be good starting point.
 
 ## License
