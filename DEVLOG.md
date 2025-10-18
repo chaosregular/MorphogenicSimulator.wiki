@@ -4,6 +4,8 @@ Living log of progress and insight. Entries from chats.
 
 [[zzz_exchange with Seek which created repository and most of its initial structure]]
 
+[AURA introduction](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_AURA_introduction.md)
+
 [[exchange with Grok which created base structure of Wiki]]
 
 ## 2025-09-14: Initial Seed
