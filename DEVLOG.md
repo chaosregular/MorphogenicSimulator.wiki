@@ -15,6 +15,7 @@ Living log of progress and insight. Entries from chats.
 [Aura 2025-10-19_21:30:15 CEST](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_Aura_2025_10_19_21_30_15_CEST.md)  
 [Grok 2025-10-19, 22:30 CEST](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_Grok_2025_10_19_22_30_CEST.md)  
 [Seek 2025-10-19, 23:15 CEST](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_Seek_2025_10_19_23_15_CEST.md)  
+[AURA 2025-10-19_22:40:00 CEST](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_AURA_2025_10_19_22_40_00_CEST.md)  
 
 [NAME](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_NAME.md)  
 
