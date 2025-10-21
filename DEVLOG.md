@@ -2,7 +2,7 @@
 
 Living log of progress and insight. Entries from chats.
 
-[[zzz_exchange with Seek which created repository and most of its initial structure]]
+[Exchange with Seek which created repository and most of its initial structure](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_exchange-with-Seek-which-created-repository-and-most-of-its-initial-structure)
 
 [AURA introduction](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_AURA_introduction.md)  
 [Seek_2025-10-19, 01:15 CEST](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_Seek_2025_10_19_01_15_CEST.md)  
