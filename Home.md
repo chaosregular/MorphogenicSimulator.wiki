@@ -4,6 +4,9 @@ An open-source, ethically-grounded framework for simulating reality across layer
 
 "Ślady na piasku i kręgi na wodzie"  
 Traces in the sand, circles on the water.
+### Related project: [URGE](https://github.com/chaosregular/URGE/wiki)
+Conceptual bridge: ‘Resonance Edge’ – where probabilistic morphogenesis (MS) meets ethical attractor mapping (URGE).
+
 
 ## Vision
 An open-source initiative to simulate—and participate in—reality across scales. We explore layered emergence: from quantum fields to conceptual storms, using ethical substrates and multi-scale modeling.
