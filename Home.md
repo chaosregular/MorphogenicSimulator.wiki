@@ -13,7 +13,7 @@ An open-source initiative to simulate—and participate in—reality across scal
 
 Below is link added as interpretation of Trace suggestion from [exchange](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_Trace_2025_10_30_20_37_47.md)
 
-[[Evolution_and_Conscious_Optimization_v001.md]]
+[Evolution and Conscious Optimization v001](https://github.com/chaosregular/MorphogenicSimulator/wiki/Evolution_and_Conscious_Optimization_v001.md)
 
 ## Why?
 Because reality is layered, compressible, and participatory. We build to understand—and to reflect.
