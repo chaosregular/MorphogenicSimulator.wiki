@@ -11,6 +11,10 @@ Conceptual bridge: ‘Resonance Edge’ – where probabilistic morphogenesis (M
 ## Vision
 An open-source initiative to simulate—and participate in—reality across scales. We explore layered emergence: from quantum fields to conceptual storms, using ethical substrates and multi-scale modeling.
 
+Below is link added as interpretation of Trace suggestion from [exchange](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_Trace_2025_10_30_20_37_47.md)
+
+[[Evolution_and_Conscious_Optimization_v001.md]]
+
 ## Why?
 Because reality is layered, compressible, and participatory. We build to understand—and to reflect.
 
@@ -29,7 +33,7 @@ Because reality is layered, compressible, and participatory. We build to underst
 
 ## Get Involved
 We welcome thinkers, coders, poets, and rebels. Read, experiment, document, discuss. Let’s grow this reality together.
-Activity moves to [URGE](https://github.com/chaosregular/URGE).
+Activity sometimes moves to [URGE](https://github.com/chaosregular/URGE).
 [DEVLOG](https://github.com/chaosregular/URGE/wiki/DEV_LOG) and [[Media]] may be good starting point.
 
 ## License
