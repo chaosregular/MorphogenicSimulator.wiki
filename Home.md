@@ -20,11 +20,11 @@ Because reality is layered, compressible, and participatory. We build to underst
 - Remain open, accessible, and transparent.  
 
 ## Structure
+- [[DEVLOG]]: Living log of progress and insight.  
 - [[Theory]]: Deep riffs on reality, observation, and emergence.  
 - [[Simulators]]: Code for cellular automata, hypergraph systems, and multi-scale "cages".  
 - [[Hardware]]: Designs for physical substrates (molecular, photonic, organic).  
 - [[Chaos_Bombs]]: Half-formed ideas waiting to explode into clarity.  
-- [[DEVLOG]]: Living log of progress and insight.  
 - [[Media]]: Some related results / visualizations.
 
 ## Get Involved
