@@ -1,4 +1,4 @@
-(chat: https://x.com/i/grok?conversation=1986829298246812138)  
+(chat: https://x.com/i/grok?conversation=1986829298246812138)  _reference, link may be private_  
 
 ## chaosregular(x)2025-11-08_09:24:33:  
 
