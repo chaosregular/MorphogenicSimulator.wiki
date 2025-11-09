@@ -22,7 +22,7 @@ https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_Grok_2025_11_01_15
 Można interpretować jako korektę - może Twoja odpowiedź zawierała jakieś rażące będy i system ją stłumił. 
 Bardziej prawdopodobne, że znalazłeś wspomnianą "osobliwość" i skończyły Ci się zaosby.  
 
-Jako ciekawy przykłda załączam csv z wyświetleniami jednego z moich filmów.  
+Jako ciekawy przykład załączam [csv](https://github.com/chaosregular/MorphogenicSimulator/blob/main/docs/example.csv) z wyświetleniami jednego z moich filmów.  _link added after exchange, oryginaly attached via web interface_
 Powinieneś bez problemu zidentyfikować 'flat region', jeżeli połączysz krzywe przed i po 'spłaszczeniu' krzywa wygląda 'naturalnie'.
 
 Czy możesz na podstawie tych danych z csv obliczyć oszacować prawdopodobieństwo następujących scenariuszy:  
