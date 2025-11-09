@@ -1,6 +1,7 @@
 (chat:https://x.com/i/grok?conversation=1986829298246812138)  _referencem link may be private_  
 
-chaosregular(x)2025-11-09_06:02:38 note:
+chaosregular(x)2025-11-09_06:02:38 note:  
+Unintended but interesting accident/experiment:  
 - after loading chat, interface continued processing [previous query](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_Grok_2025_11_08_15_03_08.md#chaosregularx2025-11-08_144330), failed like before ("Grok was unable...").  
 - chaosregular(x) clicked 'regenerate', result below. 
 - [Earlier reply for similar query in other, 'fresh' chat.](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_Grok_2025_11_08_15_03_08.md#grok-reply-2025-11-08_150308)
