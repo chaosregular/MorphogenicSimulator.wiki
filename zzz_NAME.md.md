@@ -54,3 +54,64 @@ flowchart TD
   classDef nodeCritical fill:#ffb3b3,stroke:#800000,stroke-width:2px,color:#000;
   classDef nodeFB fill:#d4ffd4,stroke:#008000,stroke-width:1.5px,color:#000;
 ```
+
+```mermaid
+flowchart TD
+
+  subgraph Knowledge[KONSTRUKT WIEDZY LOKALNEJ]
+    A((Wiedza praktyczna)):::node
+    A2((Kompetencje środowiskowe)):::node
+    A3((Umiejętności wysokiej autonomii)):::node
+  end
+
+  subgraph Pressures[CIŚNIENIA SELEKCYJNE]
+    B((Asymetria ekonomiczna)):::node
+    C((Centralizacja narzędzi)):::node
+    D((Ograniczenie czasu wolnego)):::node
+    E((Zastępowanie doświadczenia usługą)):::node
+    F((Zanik kontaktu z naturą)):::node
+  end
+
+  subgraph Entropy[ENTROPIA MEMETYCZNA]
+    G((Rozmycie przekazu)):::nodeWarning
+    H((Fragmentacja tradycji)):::nodeWarning
+    I((Utrata kodów praktycznych)):::nodeWarning
+    J((Dziedziczenie błędów)):::nodeWarning
+  end
+
+  subgraph Decay[DEGENERACJA]
+    K((Redukcja pokoleniowa)):::nodeCritical
+    L((Odcięcie od zastosowania)):::nodeCritical
+    M((Zanik kompetencji)):::nodeCritical
+  end
+
+  subgraph SelfReinforcing[SILNE SPRZĘŻENIE]
+    N((Mem "nie potrzebuję tego")):::nodeFB
+    O((Mem "to przestarzałe")):::nodeFB
+    P((Mem "ktoś zrobi to za mnie")):::nodeFB
+  end
+
+  %% FLOW
+  A --> G --> K --> M
+  A2 --> H --> M
+  A3 --> I --> M
+
+  B --> G
+  B --> H
+  C --> G
+  C --> L --> M
+  D --> F --> H --> M
+  E --> L
+  F --> I
+
+  M --> N --> G
+  M --> O --> H
+  M --> P --> L
+
+  %% Styles
+  classDef node fill:#cceaff,stroke:#0077b3,stroke-width:1.5px,color:#000;
+  classDef nodeWarning fill:#fff0e6,stroke:#cc5200,stroke-width:1.5px,color:#000;
+  classDef nodeCritical fill:#ffd6d6,stroke:#b30000,stroke-width:2px,color:#000;
+  classDef nodeFB fill:#e6ffe6,stroke:#009900,stroke-width:1.5px,color:#000;
+
+```
