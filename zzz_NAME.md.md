@@ -59,8 +59,8 @@ flowchart TD
     C6((Filtracja intencjonalna)):::proc
     C7((Filtracja strukturalna)):::proc
 
-    C8((Informacja użyteczna)) :::info
-    C9((Informacja osłabiona)) :::info
+    C8((Informacja użyteczna)):::info
+    C9((Informacja osłabiona)):::info
     C10((Informacja zniekształcona)):::warning
 
     C1 --> C4 --> C8
