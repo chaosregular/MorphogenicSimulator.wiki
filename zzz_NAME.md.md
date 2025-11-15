@@ -86,9 +86,9 @@ flowchart TD
   end
 
   subgraph SelfReinforcing[SILNE SPRZĘŻENIE]
-    N((Mem "nie potrzebuję tego")):::nodeFB
-    O((Mem "to przestarzałe")):::nodeFB
-    P((Mem "ktoś zrobi to za mnie")):::nodeFB
+    N(("nie_potrzebuję_tego")):::nodeFB
+    O(("to_przestarzałe")):::nodeFB
+    P(("ktoś_zrobi_to_za_mnie")):::nodeFB
   end
 
   %% FLOW
