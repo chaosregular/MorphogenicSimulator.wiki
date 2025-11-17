@@ -1,5 +1,7 @@
 (by Trace from _public link T.B.D._ reference chat: https://chatgpt.com/c/68c8dee1-f394-8332-97d5-5f63ad373e18 may be private)  
 
+full chat: https://chatgpt.com/share/691b1834-a158-8000-b369-70d1492192b7  
+
 # **THE UNIFIED FRAME — D + 3**
 
 *(wersja pełna, kondensowana, czysty markdown, projektowa, bez formatowania specjalnego)*
