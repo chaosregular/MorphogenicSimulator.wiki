@@ -99,7 +99,8 @@ Living log of progress and insight. Entries from chats.
 [Seek 2025-11-16_23:30:40](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_Seek_2025_11_16_23_30_40.md)  
 [Gemini 2025-11-17_13:59:35](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_Gemini_2025_11_17_13_59_35.md) _"init"_  
 [Gemini 2025-11-17_15:47:55](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_Gemini_2025_11_17_15_47_55.md) _"init tail"_  
- 
+[Trace 2025-11-17_19:47:48](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_Trace_2025_11_17_19_47_48.md)  
+
 
 
 
