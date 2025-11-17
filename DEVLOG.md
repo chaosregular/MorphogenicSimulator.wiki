@@ -97,7 +97,7 @@ Living log of progress and insight. Entries from chats.
 [Grok 2025-11-16_16:xx:xx](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_Grok_2025_11_16_16_xx_xx.md)  
 [Seek 2025-11-16_21:14:45](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_Seek_2025_11_16_21_14_45.md)  _new chat_  
 [Seek 2025-11-16_23:30:40](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_Seek_2025_11_16_23_30_40.md)  
-
+[Gemini 2025-11-17_13:59:35](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_Gemini_2025_11_17_13_59_35.md) _"init"_  
 
 
 
