@@ -160,6 +160,7 @@ Living log of progress and insight. Entries from chats.
 [Seek 2025-11-26_20:28:17_CET](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_Seek_2025_11_26_20_28_17_CET.md)  
 [Seek 2025-11-26_21:16:12_CET](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_Seek_2025_11_26_21_16_12_CET.md)  
 [Seek 2025-11-26_21:44:46_CET](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_Seek_2025_11_26_21_44_46_CET.md)  
+[Gemini 2025-11-26_22:06:10_CET](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_Gemini_2025_11_26_22_06_10_CET.md)  
 
 
 
