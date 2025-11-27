@@ -2,9 +2,6 @@
 
 Living log of progress and insight. Entries from chats.  
 
-[[zzzz_N_chunk_1.md]]  
-
-
 [Exchange with Seek which created repository and most of its initial structure](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_exchange-with-Seek-which-created-repository-and-most-of-its-initial-structure)
 
 [NAME](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_NAME.md)  
