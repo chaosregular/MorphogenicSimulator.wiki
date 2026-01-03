@@ -41,7 +41,6 @@ Living log of progress and insight. Entries from chats.
 [Grok 2025-12-10_14:45:38_CET](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_Grok_2025_12_10_14_45_38_CET.md)  
 [Grok 2025-12-10_13:26:55_CET](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_Grok_2025_12_10_13_26_55_CET.md)  
 [Grok 2025-12-09_23:08:24_CET](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_Grok_2025_12_09_23_08_24_CET.md)  
-[Seek 2025-12-17_12:47:13_CET](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_Seek_2025_12_17_12_47_13_CET.md)  
 
 [Seek 2025-12-09_21:26:36_CET](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_Seek_2025_12_09_21_26_36_CET.md)  
 [Seek 2025-12-09_16:56:54_CET](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_Seek_2025_12_09_16_56_54_CET.md)  
