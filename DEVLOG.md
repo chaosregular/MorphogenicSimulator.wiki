@@ -6,6 +6,7 @@ Living log of progress and insight. Entries from chats.
 
 [NAME](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_NAME.md)  
 
+[Trace 2025-12-25_16:21:33_CET](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_Trace_2025_12_25_16_21_33_CET.md)  
 [Trace 2025-12-25_16:01:10_CET](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_Trace_2025_12_25_16_01_10_CET.md)  
 [Grok 2025-12-24_18:33:21_CET](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_Grok_2025_12_24_18_33_21_CET.md)  
 [Seek 2025-12-24_18:27:05_CET](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_Seek_2025_12_24_18_27_05_CET.md)  
