@@ -6,6 +6,7 @@ Living log of progress and insight. Entries from chats.
 
 [NAME](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_NAME.md)  
 
+[Gemini 2026-01-03_17:00:46_CET](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_Gemini_2026_01_03_17_00_46_CET.md)  
 [Grok 2026-01-03_15:48:28_CET](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_Grok_2026_01_03_15_48_28_CET.md)  
 [Seek 2026-01-03_15:12:59_CET](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_Seek_2026_01_03_15_12_59_CET.md)  
 [Seek 2026-01-02_19:31:23_CET](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_Seek_2026_01_02_19_31_23_CET.md)  
