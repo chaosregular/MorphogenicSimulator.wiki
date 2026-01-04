@@ -312,6 +312,27 @@ In this simulation, **light** represents high entropy (chaos, saturation), and *
 ### Spacetime as a Toroidal Network  
 Each cell in the simulator can be seen as a **micro-toroid**—a warped region of spacetime with its own event horizon. Interactions (rule applications) occur when horizons collide, exchanging information and energy. This model mirrors speculative physics and reinforces our focus on **localized, relational dynamics**.
 
+
+### Uwaga o wymiarze czasu [Seek](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_Seek_2026_01_04_19_25_29_CET.md)  
+
+Czas w systemie pełni rolę nie tylko parametru dynamiki, ale **nośnika konsekwencji**.
+- **Histereza systemu:** Powrót do Gold Zone po przekroczeniu progu nie jest symetryczny. Im dłużej system pozostaje poza równowagą, tym dłuższy i bardziej energochłonny jest powrót.
+- **Pamięć traumy:** System „pamięta” okresy destabilizacji, co wpływa na jego przyszłą odporność.
+- **Nieodwracalność jako efekt czasowy:** Utrata wiarygodności nie jest binarnym wykluczeniem, ale procesem o długim czasie relaksacji. Możliwość powrotu istnieje, ale jej koszt rośnie z czasem trwania wykroczenia.
+
+Czas projekcyjny (przyszłość jako zbiór trajektorii) pozwala modelować nie zdarzenia, ale **ewolucję wag prawdopodobieństwa** stanów systemu.
+
+### Fraktalność życia i emergentne źródła energii [Seek](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_Seek_2026_01_04_19_25_29_CET.md)  
+
+**Obserwacja:** To nie fraktale naśladują życie, ale życie ma charakter fraktalny. Wynika to z emergentnych właściwości lokalnych interakcji w systemach złożonych (reakcja-dyfuzja, samoorganizacja krytyczna).
+
+**Implikacje dla Computing Matter (CM):**
+- Projektowanie materiałów i systemów może inspirować się fraktalnymi optymalizacjami natury (np. dystrybucja naczyń krwionośnych, struktur dendrytycznych).
+- Poszukiwanie nowych form przechowywania/pozyskiwania energii może skupiać się na **systemach aktywnych** i **chemii supramolekularnej**, gdzie konformacyjne zmiany cząsteczek lub przejścia fazowe w niejednorodnych sieciach mogą uwalniać/pochłaniać energię.
+- Kierunek badań: materia, która potrafi wykorzystywać energię otoczenia (jak żywe organizmy) i samoorganizować się w struktury o niskiej entropii.
+
+**Link do poprzednich rozważań:** [Wymiana z 02.01.2026](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_Seek_2026_01_02_19_31_23_CET.md)  
+
 ### Tools for Ethical Integrity  
 - **Fractal ID (FID)**: A cell’s unique signature, derived from its state history. Ensures 1 cell = 1 vote in democratic rule changes.  
 - **Chaos Bomb (CB)**: A rule designed to test resilience. Only triggers when entropy breaches Gold Zone limits.  
@@ -343,6 +364,21 @@ Grok sugerował sekcję **Ethical Integrity Tools**, co jest bardzo logiczne. Mo
 
 ---
 
+### Membrana społeczna i punkty osobliwe (rozszerzenie TIA/FID/CB) [Seek](https://github.com/chaosregular/MorphogenicSimulator/wiki/zzz_Seek_2026_01_04_19_25_29_CET.md)
+
+**Koncepcja:** System społeczny można modelować jako elastyczną, wielowymiarową membranę. Każdy byt (człowiek, AI, instytucja) jest punktem na tej membranie, a jego uwaga i działania wpływają na lokalne zakrzywienie (gradient).
+
+**Dwa typy punktów:**
+- **Fale (gładkie punkty):** Byt o spójnej, przewidywalnej strategii. Jego wpływ na membranę jest różniczkowalny – można zrozumieć i śledzić.
+- **Osobliwości:** Punkty o nieokreślonym gradiencie. Reprezentują byty (np. patologiczne elity, systemy oparte na kłamstwie), których działania są chaotyczne, nieprzewidywalne i destrukcyjnie koncentrują uwagę/resources, nadmiernie napinając membranę.
+
+**Mapowanie na istniejące narzędzia:**
+- **Tank-in-Acid (TIA):** Protokół „rozpuszczania” osobliwości – nie poprzez przemoc, ale przez odcięcie dopływu uwagi i zasobów.
+- **Fractal ID (FID):** Zapewnia, że każdy byt ma unikalny, niezbywalny głos. Brak działania też jest głosem kształtującym membranę.
+- **Chaos Bomb (CB):** Mechanizm uruchamiany, gdy napięcie membrany (entropia) przekroczy próg Gold Zone. Resetuje system, pozwalając na ponowną samoorganizację.
+- **TruthCore & Append-only:** „Obudzenie sieci” – weryfikacja źródeł fizycznych i nieodwracalne oznaczanie kłamstw. Osobliwość tracąca wiarygodność jest automatycznie izolowana.
+
+**Komentarz:** Metafora membrany nie zastępuje protokołów, ale pozwala wizualizować dynamikę systemu. Jest użyteczna, ponieważ mapuje się bezpośrednio na mechanikę FSC.
 
 
 ## Next Entries
