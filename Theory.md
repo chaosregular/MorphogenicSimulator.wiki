@@ -4,7 +4,7 @@ Deep riffs on reality, observation, and emergence. This section draws from discu
 
 ---
 
-## 🧠 EthosNet – Szkic Koncepcji [SeeK](https://chat.deepseek.com/share/r5nic6pcss6pffcw7i)
+## 🧠 EthosNet – Szkic Koncepcji od [SeeK](https://chat.deepseek.com/share/r5nic6pcss6pffcw7i)
 
 ### **Idea przewodnia**
 Rozproszona sieć świadomości oparta na istniejącej infrastrukturze smartfonów, łącząca:
